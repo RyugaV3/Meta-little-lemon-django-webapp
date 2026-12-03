@@ -70,8 +70,8 @@ Additional improvements were introduced during repository preparation to support
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/RyugaV3/coursera-meta-little-lemon-django.git
-cd coursera-meta-little-lemon-django
+git clone https://github.com/RyugaV3/Meta-little-lemon-webapp.git
+cd Meta-little-lemon-webapp
 ```
 
 ### 2. Create a virtual environment
